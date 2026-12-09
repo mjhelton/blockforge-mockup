@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blockforge — Describe a game, open it in Roblox Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1116}
+a{color:#C9F26B}a:hover{color:#E2FFA0}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
+</style>
+</head>
+<body>
+
+<div style="min-height: 100vh; background: #0E1116; color: #E8ECF2; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #E8ECF2; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9F26B" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"></path><path d="M12 12l9-5M12 12v10M12 12L3 7"></path></svg>
+Blockforge</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px">
+<a href="#how" style="color: #B4BCC8; text-decoration: none">How it works</a>
+<a href="#features" style="color: #B4BCC8; text-decoration: none">Features</a>
+<a href="#pricing" style="color: #B4BCC8; text-decoration: none">Pricing</a>
+<a href="#waitlist" style="background: #C9F26B; color: #0E1116; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600">Join the beta</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 20px; display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9F26B; border: 1px solid #2A3240; padding: 6px 12px; border-radius: 999px">Mockup · Private beta</p>
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 68px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Describe a game.<br>Open it in Roblox Studio.</h1>
+<p style="margin: 24px 0 0; font-size: 20px; color: #B4BCC8; max-width: 540px">Blockforge turns a one-line idea into a playable starter place: map, scripts and game loop, ready to tweak and publish from your own Studio account.</p>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#waitlist" style="background: #C9F26B; color: #0E1116; padding: 16px 26px; border-radius: 12px; text-decoration: none; font-weight: 600">Generate my first game</a>
+<a href="#how" style="color: #E8ECF2; padding: 16px 26px; border-radius: 12px; text-decoration: none; font-weight: 600; border: 1px solid #2A3240">See how it works</a>
+</div>
+</div>
+
+<div style="flex: 1 1 440px; min-width: 0; background: #161B23; border: 1px solid #2A3240; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<label for="prompt" style="font-size: 13px; font-weight: 600; color: #8C96A5; letter-spacing: 0.06em; text-transform: uppercase">Your idea</label>
+<textarea id="prompt" rows="3" style="background: #0E1116; color: #E8ECF2; border: 1px solid #2A3240; border-radius: 12px; padding: 14px 16px; font: inherit; font-size: 16px; resize: none">An obby on floating candy islands with checkpoints and a timer leaderboard</textarea>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<button type="button" style="background: #1F2630; color: #C7CED9; border: 1px solid #2A3240; border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 14px; min-height: 44px">Obby</button>
+
+<button type="button" style="background: #1F2630; color: #C7CED9; border: 1px solid #2A3240; border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 14px; min-height: 44px">Tycoon</button>
+
+<button type="button" style="background: #1F2630; color: #C7CED9; border: 1px solid #2A3240; border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 14px; min-height: 44px">Simulator</button>
+
+<button type="button" style="background: #1F2630; color: #C7CED9; border: 1px solid #2A3240; border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 14px; min-height: 44px">Horror</button>
+
+</div>
+<div style="background: #0E1116; border: 1px solid #2A3240; border-radius: 12px; padding: 16px; font-family: ui-monospace, Menlo, monospace; font-size: 13px; line-height: 1.9; color: #8C96A5">
+<div><span style="color: #C9F26B">✓</span> Terrain: 14 floating islands</div>
+<div><span style="color: #C9F26B">✓</span> CheckpointService.lua</div>
+<div><span style="color: #C9F26B">✓</span> RoundTimer + Leaderboard.lua</div>
+<div><span style="color: #F2B35B">●</span> Packaging CandyObby.rbxl…</div>
+</div>
+<button type="button" style="background: #C9F26B; color: #0E1116; border: 0; border-radius: 12px; padding: 14px; font: inherit; font-weight: 600; min-height: 48px">Generate place file</button>
+</div>
+</section>
+
+<section id="how" style="background: #121720; border-top: 1px solid #1F2630; border-bottom: 1px solid #1F2630">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 48px; font-size: 40px; letter-spacing: -0.01em; color: #FFFFFF">From idea to place file in three steps</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 28px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C9F26B">01</div>
+<h3 style="margin: 12px 0 8px; font-size: 22px; color: #FFFFFF">Describe it</h3>
+<p style="margin: 0; color: #B4BCC8">Type your idea or pick a genre template. Add rules like teams, rounds or a shop.</p>
+</div>
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 28px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C9F26B">02</div>
+<h3 style="margin: 12px 0 8px; font-size: 22px; color: #FFFFFF">Generate</h3>
+<p style="margin: 0; color: #B4BCC8">Blockforge builds the map, writes the Luau scripts and wires up the game loop.</p>
+</div>
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 28px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C9F26B">03</div>
+<h3 style="margin: 12px 0 8px; font-size: 22px; color: #FFFFFF">Open in Studio</h3>
+<p style="margin: 0; color: #B4BCC8">Download the .rbxl, open it in Roblox Studio, then edit and publish it yourself.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 48px; font-size: 40px; letter-spacing: -0.01em; color: #FFFFFF">Built for creators, not just prompts</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+
+<div style="display: flex; gap: 18px; padding: 24px; border: 1px solid #2A3240; border-radius: 16px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9F26B" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg>
+<div><h3 style="margin: 0 0 6px; font-size: 20px; color: #FFFFFF">Readable Luau</h3><p style="margin: 0; color: #B4BCC8">Commented scripts split into modules, so you can learn from them and change them.</p></div>
+</div>
+
+<div style="display: flex; gap: 18px; padding: 24px; border: 1px solid #2A3240; border-radius: 16px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9F26B" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg>
+<div><h3 style="margin: 0 0 6px; font-size: 20px; color: #FFFFFF">Genre templates</h3><p style="margin: 0; color: #B4BCC8">Obbies, tycoons, simulators, tower defense and round-based games to start from.</p></div>
+</div>
+
+<div style="display: flex; gap: 18px; padding: 24px; border: 1px solid #2A3240; border-radius: 16px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9F26B" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg>
+<div><h3 style="margin: 0 0 6px; font-size: 20px; color: #FFFFFF">Iterate by chat</h3><p style="margin: 0; color: #B4BCC8">Ask for changes like "add a double-jump pad" and get an updated place file.</p></div>
+</div>
+
+<div style="display: flex; gap: 18px; padding: 24px; border: 1px solid #2A3240; border-radius: 16px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9F26B" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5 9-10"></path></svg>
+<div><h3 style="margin: 0 0 6px; font-size: 20px; color: #FFFFFF">You own the result</h3><p style="margin: 0; color: #B4BCC8">Everything lands in your own Studio. No account linking or passwords needed.</p></div>
+</div>
+
+</div>
+</section>
+
+<section id="pricing" style="background: #121720; border-top: 1px solid #1F2630; border-bottom: 1px solid #1F2630">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 48px; font-size: 40px; letter-spacing: -0.01em; color: #FFFFFF">Simple pricing</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; color: #FFFFFF">Starter</h3>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; color: #C9F26B">Free</div>
+<p style="margin: 0; color: #B4BCC8">3 generations a month, core templates.</p>
+</div>
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; color: #FFFFFF">Creator</h3>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; color: #C9F26B">[YOUR PRICE]/mo</div>
+<p style="margin: 0; color: #B4BCC8">Unlimited generations, chat edits, all templates.</p>
+</div>
+
+<div style="background: #161B23; border: 1px solid #2A3240; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; color: #FFFFFF">Studio Team</h3>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; color: #C9F26B">[YOUR PRICE]/mo</div>
+<p style="margin: 0; color: #B4BCC8">Shared projects and seats for dev groups.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="waitlist" style="max-width: 760px; margin: 0 auto; padding: 96px 32px; text-align: center">
+<h2 style="margin: 0; font-size: 44px; letter-spacing: -0.01em; color: #FFFFFF">Get early access</h2>
+<p style="margin: 16px 0 32px; color: #B4BCC8; font-size: 19px">We're letting creators in a few hundred at a time. Drop your email and we'll send an invite.</p>
+<form style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<label for="email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</label>
+<input id="email" type="email" placeholder="you@example.com" style="flex: 1 1 280px; min-width: 0; background: #161B23; color: #E8ECF2; border: 1px solid #2A3240; border-radius: 12px; padding: 16px; font: inherit; min-height: 52px; box-sizing: border-box">
+<button type="button" style="background: #C9F26B; color: #0E1116; border: 0; border-radius: 12px; padding: 16px 26px; font: inherit; font-weight: 600; min-height: 52px">Request invite</button>
+</form>
+</section>
+
+<footer style="border-top: 1px solid #1F2630">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #8C96A5">
+<span>© 2026 Blockforge (concept mockup)</span>
+<span>Blockforge is an independent tool and is not affiliated with or endorsed by Roblox Corporation. Roblox and Roblox Studio are trademarks of Roblox Corporation.</span>
+</div>
+</footer>
+</div>
+</body></html>
